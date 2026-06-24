@@ -1,2 +1,5 @@
 # Data-Analytics-Class-About-SQL
 This contains a little insight into what SQL is all about
+##Brief Introduction of what SQL is all about
+SQL which can be known as Sequel or Structured Query Language is a programming lanuage that is designed to specifically communicate with relational databases which allows us to create, manipulate and share data. A Relational Database Management System is needed in order to use SQL and SQL serves as the link between the analyst and the Database (where informations are stored and can be collected). For a Relational Database Managemet System, We have PostgreSQL and MySQL. A relational database organizes data into tables, similar to spreadsheets. Each table has columns and rows. SQL lets you ask questions of that data and manipulate it precisely.
+As a data analyst, SQL is typically the first tool you use to pull and shape raw data before it ever reaches Excel — much like the retail and employee datasets we've worked with where SQL would be the natural way to query a live transactions table.
